@@ -14,11 +14,10 @@ In this project, we needed to stream data from various types of Schneider Electr
 3- Meters connected to gateway and Forward Data through OPCUA.png
 
 ### 1. Direct Modbus TCP Polling (PM7400 / PM5700)
-![Direct Modbus Flow](Direct Forward through MQTT.png)
 *This flow handles direct IP-based Modbus polling, extracting the required registers and routing the payloads.*
 
 ### 2. Multi-Slave Gateway Polling (PM2100 & Gas/Air Flow)
-![Gateway Flow](Meters connected to gateway and Forward Data through OPCUA.png)
+(Meters connected to gateway and Forward Data through OPCUA.png)
 *This flow sequences requests to a single Gateway IP, iterating through multiple Slave IDs to extract data from daisy-chained serial meters without packet collision.*
 
 ## 🛠️ Tech Stack & Protocols

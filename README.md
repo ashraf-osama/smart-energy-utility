@@ -9,15 +9,10 @@ In this project, we needed to stream data from various types of Schneider Electr
 * **Web Dashboard Integration (Dual-Path):** Engineered two distinct data delivery scenarios to feed the company web dashboards. The first scenario exposes the structured telemetry via a local **OPC UA Server**, while the second scenario formats the data into JSON and publishes it to a **Dockerized RabbitMQ (MQTT)** broker.
 
 ## 🔄 Node-RED Flow Design
-1- Direct Forward through OPCUA.png
-2- Direct Forward through MQTT.png
-3- Meters connected to gateway and Forward Data through OPCUA.png
-
 ### 1. Direct Modbus TCP Polling (PM7400 / PM5700)
 *This flow handles direct IP-based Modbus polling, extracting the required registers and routing the payloads.*
 
 ### 2. Multi-Slave Gateway Polling (PM2100 & Gas/Air Flow)
-(Meters connected to gateway and Forward Data through OPCUA.png)
 *This flow sequences requests to a single Gateway IP, iterating through multiple Slave IDs to extract data from daisy-chained serial meters without packet collision.*
 
 ## 🛠️ Tech Stack & Protocols
